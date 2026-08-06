@@ -1,0 +1,17 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.tmp
+.idea/
+.vscode/
+
+# Local profiles may contain personal writing or brand data
+personal-style-profile.local.md
+visual-style-profile.local.md
+.anti-ai-style/
+
+# Tool caches
+__pycache__/
+.pytest_cache/

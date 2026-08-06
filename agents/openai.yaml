@@ -1,0 +1,4 @@
+interface:
+  display_name: "anti_ai_style"
+  short_description: "Reduce generic AI patterns without losing accuracy"
+  default_prompt: "Use $anti-ai-style to revise this content while preserving facts, intent, and the author's voice."
